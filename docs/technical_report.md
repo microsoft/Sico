@@ -841,6 +841,8 @@ A Digital Worker can start from a baseline model fine-tuned on structured domain
 
 Compared with training-free evolution, this track operates on a longer cycle and updates a smaller set of artifacts (model weights), but it is the only mechanism that can raise the *baseline* capability of the worker. The two tracks are designed to be complementary: training-free evolution adapts the system between training runs, while training-based evolution periodically lifts the floor from which training-free evolution operates.
 
+**Research progress (November 2026).** [**Sico-GUI**](https://github.com/microsoft/Sico/releases/download/paper-sico-gui/sico-gui.pdf) validates Sico's **Data and Model Co-Evolution** method for training-based evolution on GUI tasks: model capabilities shape the training data, and the resulting data improve the model in turn. On AndroidWorld, mean success rose from 12.4% to 29.0% for Qwen3.5-0.8B and from 45.4% to 61.5% for Qwen3.5-9B.
+
 ---
 
 ## 6. Evaluation Loop
