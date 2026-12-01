@@ -11,6 +11,12 @@ This directory contains the main documentation for Sico.
 | **Development**: building, testing, and extending Sico | [development.md](development.md) |
 | **Roadmap**: direction and what is in / out of scope | [roadmap.md](roadmap.md) |
 
+## Papers
+
+Technical reports and research papers live under [`papers/`](papers/):
+
+- [Sico-GUI: Training GUI Agents through Data and Model Co-Evolution](papers/sico-gui.pdf) (November 2026)
+
 ## Other docs in the repo
 
 - [LLM Hub](../backend/docs/llmhub.md): the unified model runtime API and provider adapters.

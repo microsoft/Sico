@@ -4,7 +4,7 @@
  
 | Date | Type | Update |
 |------|------|--------|
-| **20261130** | Paper | Published the [**Sico-GUI technical report**](https://github.com/microsoft/Sico/releases/download/paper-sico-gui/sico-gui.pdf), validating Sico's **Data and Model Co-Evolution** method on GUI tasks. |
+| **20261130** | Paper | Published the [**Sico-GUI technical report**](docs/papers/sico-gui.pdf), validating Sico's **Data and Model Co-Evolution** method on GUI tasks. |
 | **20260722** | Release | Released **Sico v0.3.0**, introducing multi-session chat, project context management and experience improvements. |
 | **20260708** | Model | Released [**GELab-Zero-4B-preview-Sico-Evolution**](https://huggingface.co/microsoft/GELab-Zero-4B-preview-Sico-Evolution), an open-source GUI foundation model on HuggingFace. |
 
@@ -98,7 +98,7 @@ Frontend (React) ──HTTP/SSE──▶ Nginx ──▶ Backend (Go / Gin)
 On top of this runtime, Sico organizes work into **three loops** that together form the co-evolution cycle between Operators and Digital Workers:
 
 - **Execution Loop**: turns an Operator goal into a traced agent run. The Cortex–Action–Memory stack executes inside an observable Sandbox and emits structured trajectories: actions, intermediate states, tool outputs, and environmental feedback.
-- **Evolution Loop**: converts those trajectories into reusable capability. A Reflector → Curator pipeline distills successful strategies and recurring failure patterns into a per-(project, agent) **Playbook** that is injected into the next run's workspace (training-free), while the same signals can also be fed back into base-model training (training-based). Beyond any single model, Sico provides a general-purpose model evolution pipeline that turns real execution traces into round-after-round improvement for any agent. Our first open release, [Sico-Evolution GUI agent](https://huggingface.co/microsoft/GELab-Zero-4B-preview-Sico-Evolution), applies this pipeline to a GUI agent and already reaches 82.9% task success, competitive with leading proprietary models. Sico's **Data and Model Co-Evolution** method for training-based evolution has also been validated on GUI tasks in [**Sico-GUI**](https://github.com/microsoft/Sico/releases/download/paper-sico-gui/sico-gui.pdf).
+- **Evolution Loop**: converts those trajectories into reusable capability. A Reflector → Curator pipeline distills successful strategies and recurring failure patterns into a per-(project, agent) **Playbook** that is injected into the next run's workspace (training-free), while the same signals can also be fed back into base-model training (training-based). Beyond any single model, Sico provides a general-purpose model evolution pipeline that turns real execution traces into round-after-round improvement for any agent. Our first open release, [Sico-Evolution GUI agent](https://huggingface.co/microsoft/GELab-Zero-4B-preview-Sico-Evolution), applies this pipeline to a GUI agent and already reaches 82.9% task success, competitive with leading proprietary models. Sico's **Data and Model Co-Evolution** method for training-based evolution has also been validated on GUI tasks in [**Sico-GUI**](docs/papers/sico-gui.pdf).
 - **Evaluation Loop** *(planned)*: analyzes failed task trajectories and attributes the root cause using an L1–L4 failure taxonomy, from high-level ownership to concrete failure mode. The results help the Operator provide targeted corrections and feed failure insights back into Experience Learning and future training.
 
 ## Features
