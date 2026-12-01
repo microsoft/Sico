@@ -28,7 +28,7 @@ repos:
         exclude: '(^|/).*/deployments/(helm|charts/[^/]+)/templates/.*\.ya?ml$' # Helm templates are Go templates, not plain YAML
       - id: check-added-large-files
         args: ["--maxkb=1024"]
-        exclude: '^backend/internal/embeddata/|^frontend/packages/app/public/landing/assets/(images|videos)/'
+        exclude: '^backend/internal/embeddata/|^frontend/packages/app/public/landing/assets/(images|videos)/|^docs/papers/sico-gui\.pdf$'
       - id: check-merge-conflict
       - id: mixed-line-ending
         args: ["--fix=lf"]
