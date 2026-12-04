@@ -75,7 +75,7 @@ class HLESession(Session):
     def __init__(
         self,
         task_idx: int,
-        judge_model: str = "o3-mini-2025-01-31",
+        judge_model: str = "gpt-5.6-sol",
         session_id: str | None = None,
         agent_timeout: int = 900,
         **_kwargs: Any,
@@ -195,7 +195,7 @@ class HLESession(Session):
             try:
                 resp = await litellm.acompletion(
                     model=self._judge_model,
-                    max_tokens=4096,
+                    max_completion_tokens=4096,
                     messages=[{"role": "user", "content": prompt}],
                     response_format=ExtractedAnswer,
                 )
@@ -296,7 +296,7 @@ def calib_err(confidence, correct, p="2", beta=100):
 
 class HLEEvaluator(Evaluator):
 
-    def __init__(self, subset: str = "test", judge_model: str = "o3-mini-2025-01-31", agent_timeout: int = 900) -> None:
+    def __init__(self, subset: str = "test", judge_model: str = "gpt-5.6-sol", agent_timeout: int = 900) -> None:
         self._subset = subset
         self._judge_model = judge_model
         self._agent_timeout = agent_timeout
@@ -378,7 +378,7 @@ class HLEBenchmark(Benchmark, BaseModel):
         return HLESession
 
     subset: Literal["test"] = "test"
-    judge_model: str = "o3-mini-2025-01-31"
+    judge_model: str = "gpt-5.6-sol"
     agent_timeout: int = 900
     runner: RunnerName | None = None
 
