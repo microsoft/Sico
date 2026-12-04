@@ -1,0 +1,8 @@
+{# Sico-GUI single-turn user prompt: the task and the summaries of previous steps. #}
+{% macro user_prompt(task, summary_history=()) %}
+Task:
+{{ task }}
+
+History:
+{% for summary in summary_history %}{{ loop.index }}. {{ summary }}{{ "\n" if not loop.last else "" }}{% endfor %}
+{% endmacro %}
