@@ -60,7 +60,7 @@ fastapi-sso==0.21.0
 fastmcp==3.1.0
 fastuuid==0.14.0
 ffmpy==1.0.0
-filelock==3.25.0
+filelock==4.3.0
 flask==3.1.3
 flatbuffers==25.12.19
 fonttools==4.61.1
