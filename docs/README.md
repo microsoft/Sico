@@ -16,6 +16,7 @@ This directory contains the main documentation for Sico.
 Technical reports and research papers live under [`papers/`](papers/):
 
 - [Sico-GUI: Training GUI Agents through Data and Model Co-Evolution](papers/sico-gui.pdf) (November 2026)
+- [Beyond Self-Improving Agents: Toward Co-Evolving Human–AI Systems](papers/position-paper.pdf) (EACL 2027)
 
 ## Other docs in the repo
 
