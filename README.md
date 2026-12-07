@@ -12,7 +12,7 @@
 [![Python](https://img.shields.io/badge/Python-3.13+-3776AB.svg)](core/pyproject.toml)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
-[Overview](docs/overview.md) · [Quick Start](docs/quickstart.md) · [Technical Report](docs/technical_report.md) · [Agentic Evolution](https://github.com/agentic-evolution/awesome-agentic-evolution) · [Development](docs/development.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](docs/roadmap.md)
+[Overview](docs/overview.md) · [Quick Start](docs/quickstart.md) · [Technical Report](docs/technical_report.md) · [Position Paper](docs/papers/position-paper.pdf) · [Development](docs/development.md) · [Contributing](CONTRIBUTING.md) · [Roadmap](docs/roadmap.md)
 
 </div>
 
@@ -55,7 +55,7 @@ Human operators supervise execution quality, intervene when necessary, and guide
  
 This creates a practical **Co-Evolution** loop where humans and Digital Workers continuously improve together through real work. 
 
-For a comprehensive survey of this direction, refer to [**Agentic Evolution: From Self-Improving Agents to Co-Evolving Human–AI Systems** ](https://www.microsoft.com/en-us/research/publication/agentic-evolution-from-self-improving-agents-to-co-evolving-human-ai-systems/)
+For a deeper discussion of this direction, see [**Beyond Self-Improving Agents: Toward Co-Evolving Human–AI Systems**](docs/papers/position-paper.pdf).
 
 > Learn more: [What is Sico](docs/overview.md).
 

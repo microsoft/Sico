@@ -35,7 +35,7 @@ Human operators supervise execution quality, intervene when necessary, and guide
  
 This creates a practical **Co-Evolution** loop where humans and Digital Workers continuously improve together through real work. 
 
-For a comprehensive survey of this direction, refer to [**Agentic Evolution: From Self-Improving Agents to Co-Evolving Human–AI Systems** ](https://www.microsoft.com/en-us/research/publication/agentic-evolution-from-self-improving-agents-to-co-evolving-human-ai-systems/)
+For a deeper discussion of this direction, see [**Beyond Self-Improving Agents: Toward Co-Evolving Human–AI Systems**](docs/papers/position-paper.pdf).
 
 > Learn more: [What is Sico](docs/overview.md).
 
