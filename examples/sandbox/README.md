@@ -5,6 +5,7 @@ These examples target the sandbox-client API surface protected by HMAC headers.
 ## Scripts
 
 - `python3 -m examples.sandbox.apply_and_release`
+- `python3 -m examples.sandbox.floo_remote_execution`
 
 ## Environment
 
@@ -30,3 +31,27 @@ auth path worked, but no matching sandbox was available for that instance.
 
 The script signs each request using the same `clientID|timestamp|nonce` payload
 shape enforced by the backend middleware.
+
+## Floo remote execution
+
+`floo_remote_execution` is the remote counterpart to the lease flow above:
+instead of leasing a sandbox Sico already manages (the Linux workstation or
+emulator types), it creates an isolated [Floo](https://getfloo.com) sandbox
+on demand, writes a task file into it, executes it, and terminates the
+sandbox. It suits Digital Worker steps that need code execution when no
+local workstation sandbox is available.
+
+Unlike the other examples, this one needs one third-party package:
+
+```bash
+pip install floo-sandbox
+export FLOO_KEY=...        # a Floo API key; FLOO_API_KEY also works
+# export FLOO_ORG_ID=...   # only for a personal key: the org to act in
+python3 -m examples.sandbox.floo_remote_execution
+```
+
+Optional environment:
+
+- `FLOO_APP_NAME`: Floo app the sandbox is created under, defaults to
+  `sico-digital-worker` (created if missing)
+- `FLOO_SANDBOX_TIMEOUT`: sandbox timeout in seconds, defaults to `600`
