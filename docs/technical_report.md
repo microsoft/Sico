@@ -843,6 +843,8 @@ Compared with training-free evolution, this track operates on a longer cycle and
 
 **Research progress (November 2026).** [**Sico-GUI**](papers/sico-gui.pdf) validates Sico's **Data and Model Co-Evolution** method for training-based evolution on GUI tasks: model capabilities shape the training data, and the resulting data improve the model in turn. On AndroidWorld, mean success rose from 12.4% to 29.0% for Qwen3.5-0.8B, from 12.1% to 41.1% for Qwen3.5-2B, from 37.4% to 54.3% for Qwen3.5-4B, and from 45.4% to 61.5% for Qwen3.5-9B.
 
+**Model release (December 2026).** We released the four Sico-GUI checkpoints on Hugging Face under the MIT license: [Sico-GUI-0.8B](https://huggingface.co/microsoft/Sico-GUI-0.8B), [Sico-GUI-2B](https://huggingface.co/microsoft/Sico-GUI-2B), [Sico-GUI-4B](https://huggingface.co/microsoft/Sico-GUI-4B), and [Sico-GUI-9B](https://huggingface.co/microsoft/Sico-GUI-9B).
+
 ---
 
 ## 6. Evaluation Loop
