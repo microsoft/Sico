@@ -20,6 +20,7 @@
  
 | Date | Type | Update |
 |------|------|--------|
+| **20261204** | Model | Released **Sico-GUI**, a family of open-source models that automate tasks in Android apps. Hugging Face: [**0.8B**](https://huggingface.co/microsoft/Sico-GUI-0.8B) · [**2B**](https://huggingface.co/microsoft/Sico-GUI-2B) · [**4B**](https://huggingface.co/microsoft/Sico-GUI-4B) · [**9B**](https://huggingface.co/microsoft/Sico-GUI-9B). |
 | **20261130** | Paper | Published the [**Sico-GUI technical report**](docs/papers/sico-gui.pdf), validating Sico's **Data and Model Co-Evolution** method on GUI tasks. |
 | **20260916** | Release | Released [**Sico v0.5.0**](https://github.com/microsoft/Sico/releases/tag/v0.5.0), introducing multi-tenant organization management, prepared task environments, Linux workstation sandboxes, and unified main/sub-agent execution. |
 | **20260825** | Release | Released [**Sico v0.4.0**](https://github.com/microsoft/Sico/releases/tag/v0.4.0), introducing RBAC, scheduled tasks, Digital Worker management, and AgentStream. |
@@ -243,6 +244,7 @@ sico/
 | What Sico is and why it exists | [docs/overview.md](docs/overview.md) |
 | Quick start & deployment | [docs/quickstart.md](docs/quickstart.md) |
 | System architecture, Experience Learning, and full design | [docs/technical_report.md](docs/technical_report.md) |
+| Sico-GUI for Android | [Technical report](docs/papers/sico-gui.pdf) · [Model weights](docs/papers/README.md#sico-gui) |
 | Development workflow (build, test, protobuf, DI) | [docs/development.md](docs/development.md) |
 | Roadmap & vision | [docs/roadmap.md](docs/roadmap.md) |
 | LLM Hub API & provider adapters | [backend/docs/llmhub.md](backend/docs/llmhub.md) |
